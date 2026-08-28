@@ -1,0 +1,63 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local databases and vector stores
+db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Trained model artifacts
+models/
+*.pkl
+*.joblib
+*.onnx
+
+# Generated slide/artifact exports
+docs/slides/
+*.pptx
+*.pdf
+
+# Logs and runtime files
+*.log
+logs/
+tmp/
+temp/
+
+# Streamlit local state
+.streamlit/secrets.toml
